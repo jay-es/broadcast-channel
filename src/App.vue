@@ -1,11 +1,17 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import BCComponent from './BC.vue'
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <main class="p-4">
+    <h1 class="text-2xl font-bold">BroadcastChannel!</h1>
+
+    <div class="mt-6 flex gap-6">
+      <BCComponent />
+      <BCComponent />
+      <BCComponent />
+    </div>
+  </main>
 </template>
 
 <style scoped></style>
